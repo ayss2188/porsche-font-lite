@@ -1,0 +1,9 @@
+{
+  "version": "1.2",
+  "code": 10003,
+  "arch": "arm64",
+  "file": "fontlab-engine-porsche-arm64-v1.2.zip",
+  "url": "https://github.com/ayss2188/porsche-font-lite/releases/download/engine-v1.2/fontlab-engine-porsche-arm64-v1.2.zip",
+  "sha256": "5dfe047d22c6f5d35cca68a166aaa240afd4954eeb27244fdbc198f4d26e15aa",
+  "size": 27186157
+}
