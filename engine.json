@@ -4,7 +4,7 @@
   "arch": "arm64",
   "file": "fontlab-engine-porsche-arm64-v1.0.zip",
   "url": "https://github.com/ayss2188/porsche-font-lite/releases/download/engine-v1.0/fontlab-engine-porsche-arm64-v1.0.zip",
-  "sha256": "061afb1ed85eaf4905ee7e0c3e2213bb643f5dea4d8d62b073af949188e9e643",
-  "size": 27186551,
+  "sha256": "19555fcdf0703e80171adf30e1905e25a1a662ef6c77fe6b24883ed822befb2b",
+  "size": 27186549,
   "changelog": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/ENGINE-CHANGELOG.md"
 }
