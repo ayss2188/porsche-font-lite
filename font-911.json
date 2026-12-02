@@ -1,10 +1,10 @@
 {
-  "version": "v1.0",
-  "versionCode": 10000,
+  "version": "v1.1",
+  "versionCode": 11000,
   "variant": "colon",
-  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/fonts-v1.0/porsche-fontpack-911-v1.0.zip",
+  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/fonts-v1.1/porsche-fontpack-911-v1.1.zip",
   "changelog": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/911/FONT-CHANGELOG.md",
-  "sha256": "3ab036b158bb32c34e11cff6586bca3e9ab4bf05a4fb572b113800856c960593",
-  "size": 27398085,
+  "sha256": "e4fed6442451abdff51c75b5138e1a33fb18b6d5c703a4ecb99505af12f0355a",
+  "size": 28821618,
   "minModuleCode": 460000
 }
