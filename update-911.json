@@ -1,10 +1,11 @@
 {
-  "version": "v4.6.0.1",
-  "versionCode": 460001,
-  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.6.0.1/porsche-font-911-v4.6.0.1-lite.zip",
-  "aliyunZipUrl": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/911/porsche-font-911-v4.6.0.1-lite.zip",
-  "githubZipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.6.0.1/porsche-font-911-v4.6.0.1-lite.zip",
+  "version": "v4.7.1",
+  "versionCode": 470100,
+  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.1/porsche-font-911-v4.7.1-lite.zip",
+  "aliyunZipUrl": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/911/porsche-font-911-v4.7.1-lite.zip",
+  "githubZipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.1/porsche-font-911-v4.7.1-lite.zip",
   "changelog": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/911/CHANGELOG.md",
-  "sha256": "ef5d17bab15706b07fd7c61234efbdf18f8e99c893a1dd48dc9fa68dd3fffcbf",
-  "size": 850926
+  "sha256": "c441dd7a7eb2ae1662062660b4138880d756e02c9766f258ef16ba969dac34a6",
+  "size": 1014541,
+  "minModuleCode": 460000
 }
