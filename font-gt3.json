@@ -1,10 +1,10 @@
 {
-  "version": "v1.0",
-  "versionCode": 10000,
+  "version": "v1.1",
+  "versionCode": 11000,
   "variant": "flair",
-  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/fonts-v1.0/porsche-fontpack-gt3-v1.0.zip",
+  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/fonts-v1.1/porsche-fontpack-gt3-v1.1.zip",
   "changelog": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/gt3/FONT-CHANGELOG.md",
-  "sha256": "8fbf6984cffd9eb40f80fbec2d53d270c16bd0213e8a13e272b38cb2aa359aad",
-  "size": 27398093,
+  "sha256": "5879dc9010d2fa3d4443a17c82d286fc6b3a695e9e54bac607c2c77a0c086e7c",
+  "size": 28821608,
   "minModuleCode": 460000
 }
