@@ -1,10 +1,10 @@
 {
-  "version": "v1.1",
-  "versionCode": 11000,
+  "version": "v1.2",
+  "versionCode": 12000,
   "variant": "none",
-  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/fonts-v1.1/porsche-fontpack-718-v1.1.zip",
+  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/fonts-v1.2/porsche-fontpack-718-v1.2.zip",
   "changelog": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/718/FONT-CHANGELOG.md",
-  "sha256": "12ca567f70fa4e211ca3f3782e01a43ecf2336551affb415240f759c51643525",
-  "size": 28821542,
+  "sha256": "7ee28db2bfe622ea55a67f24b6d0e0b85d51130a69473e27028af1d3e9fb4598",
+  "size": 28608817,
   "minModuleCode": 460000
 }
