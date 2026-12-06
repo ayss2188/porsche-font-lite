@@ -1,10 +1,10 @@
 {
-  "version": "v1.1",
-  "versionCode": 11000,
+  "version": "v1.2",
+  "versionCode": 12000,
   "variant": "multi",
-  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/fonts-v1.1/porsche-fontpack-multi-v1.1.zip",
+  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/fonts-v1.2/porsche-fontpack-multi-v1.2.zip",
   "changelog": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/multi/FONT-CHANGELOG.md",
-  "sha256": "caeea2ff75c47ad40e276c8b4ed4953aee8468f24fd6a01d97bc1dd97c515e9a",
-  "size": 86459551,
+  "sha256": "1ef2ef552ea43f24eec07af0e945c956a55efae5b6ceac47b8ae3407ec2f0ca7",
+  "size": 85820653,
   "minModuleCode": 460000
 }
