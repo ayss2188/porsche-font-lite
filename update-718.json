@@ -1,11 +1,11 @@
 {
-  "version": "v4.7.2",
-  "versionCode": 470200,
-  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.2/porsche-font-718-v4.7.2-lite.zip",
-  "aliyunZipUrl": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/718/porsche-font-718-v4.7.2-lite.zip",
-  "githubZipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.2/porsche-font-718-v4.7.2-lite.zip",
+  "version": "v4.7.3",
+  "versionCode": 470300,
+  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.3/porsche-font-718-v4.7.3-lite.zip",
+  "aliyunZipUrl": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/718/porsche-font-718-v4.7.3-lite.zip",
+  "githubZipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.3/porsche-font-718-v4.7.3-lite.zip",
   "changelog": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/718/CHANGELOG.md",
-  "sha256": "d82baa38cf1a879d3dc95be73d360013668a919d721489b16e072375d83bbf22",
-  "size": 1095105,
+  "sha256": "243f73e1fd7aa4ff20282d714290c562092ce8022e77630b5e430d332f7261cc",
+  "size": 1095120,
   "minModuleCode": 460000
 }
