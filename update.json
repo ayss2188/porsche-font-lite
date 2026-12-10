@@ -5,7 +5,7 @@
   "aliyunZipUrl": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/multi/porsche-font-multi-v4.7.4-lite.zip",
   "githubZipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.4/porsche-font-multi-v4.7.4-lite.zip",
   "changelog": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/multi/CHANGELOG.md",
-  "sha256": "9ea839df1dbfb97ede398134faa58e53ea5fb488462ea3260cf9aa27da77f168",
-  "size": 1109396,
+  "sha256": "1a52f81818450b3fcc052dd398ec21802083c4775cf94c81dbbb27bbab4e6390",
+  "size": 1108656,
   "minModuleCode": 460000
 }
