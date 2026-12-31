@@ -1,11 +1,11 @@
 {
-  "version": "v4.7.4",
-  "versionCode": 470400,
-  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.4/porsche-font-gt3-v4.7.4-lite.zip",
-  "aliyunZipUrl": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/gt3/porsche-font-gt3-v4.7.4-lite.zip",
-  "githubZipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.4/porsche-font-gt3-v4.7.4-lite.zip",
+  "version": "v4.7.5",
+  "versionCode": 470500,
+  "zipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.5/porsche-font-gt3-v4.7.5-lite.zip",
+  "aliyunZipUrl": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/gt3/porsche-font-gt3-v4.7.5-lite.zip",
+  "githubZipUrl": "https://github.com/ayss2188/porsche-font-lite/releases/download/v4.7.5/porsche-font-gt3-v4.7.5-lite.zip",
   "changelog": "https://cfs-porsche-downloads-q2188366745.oss-cn-hangzhou.aliyuncs.com/porsche/gt3/CHANGELOG.md",
-  "sha256": "76d70b5ccb86cf76f5e1ed42e07417959f19a840c46ea199230febba2adfaf36",
-  "size": 1108662,
+  "sha256": "f325bea161624ac613af494e4824418010dbfc658582e4adb58006da71813f76",
+  "size": 1159477,
   "minModuleCode": 460000
 }
